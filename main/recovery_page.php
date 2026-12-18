@@ -109,7 +109,7 @@ $visibleIssues = array_filter(
             </section>
         </main>
 
-        <footer class="footer">XAMPP MySQL recovery tool &copy; <?= date('Y') ?> Andrew Pablos</footer>
+        <footer class="footer">XAMPP MySQL recovery tool &copy; <?= date('Y') ?> Andrew Pabloss</footer>
     </div>
 </body>
 </html>
